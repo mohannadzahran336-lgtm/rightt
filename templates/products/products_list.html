@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+
+{% block title %}Our Products - Right Tec{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="page-header">
+    <h1>Our Products</h1>
+    <p>Comprehensive Medical Solutions</p>
+</div>
+
+<!-- Page Content -->
+<div class="page-content">
+    <div class="content-section">
+        <h2>Product Categories</h2>
+        <p>Right Tec offers a comprehensive range of medical products and solutions across four main categories:</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin: 40px 0;">
+            {% for category in categories %}
+            <a href="{% url 'products:category_detail' category.slug %}" style="text-decoration: none; color: inherit; display: block;">
+                <div style="background: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: all 0.3s ease; cursor: pointer;">
+                    <div style="width: 100%; height: 250px; overflow: hidden; background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);">
+                        {% if category.image %}
+                        <img src="{{ category.image.url }}" alt="{{ category.name }}" style="width: 100%; height: 100%; object-fit: cover;">
+                        {% else %}
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: white;">
+                            <i class="fas fa-image" style="font-size: 60px;"></i>
+                        </div>
+                        {% endif %}
+                    </div>
+                    <div style="padding: 25px; background: linear-gradient(135deg, var(--accent-color) 0%, var(--light-accent) 100%); color: var(--text-dark);">
+                        <h3 style="font-size: 22px; margin-bottom: 10px; color: var(--text-dark);">{{ category.name }}</h3>
+                        <p style="font-size: 14px; opacity: 0.9; color: var(--text-dark);">{{ category.description|truncatewords:15 }}</p>
+                    </div>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<style>
+    a[style*="text-decoration: none"] div:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow-lg);
+    }
+</style>
+{% endblock %}

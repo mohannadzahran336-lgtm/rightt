@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}CEO's Message - Right Tec{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="page-header">
+    <h1>CEO's Message</h1>
+    <p>Leadership Vision and Direction</p>
+</div>
+
+<!-- Page Content -->
+<div class="page-content">
+    <div class="content-section">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; margin: 40px 0;">
+            <div>
+                <h2 style="margin: 0 0 20px; color: var(--primary-color);">A Message from Our CEO</h2>
+                <p style="font-size: 18px; line-height: 1.9; color: var(--text-dark); margin: 0 0 18px;">
+                    My mission is to create a strong, high-quality, and innovative work environment that keeps pace with current developments and to collaborate with distinguished international partners in the production of medical equipment.
+                </p>
+                <p style="color: var(--text-light); line-height: 1.9; margin: 0;">
+                    At Right Tec, we believe that excellence is not just a goal—it's a commitment we make every day to our customers, partners, and employees. We are dedicated to advancing healthcare through innovative solutions and unwavering dedication to quality.
+                </p>
+            </div>
+
+            <div style="text-align: center;">
+                <div class="ceo-image">
+                    <img src="{% static 'img/p.png' %}" alt="BME. Esmail Almahdi" style="width: 100%; max-width: 420px; height: auto;">
+                </div>
+                <h3 style="color: var(--primary-color); margin: 18px 0 6px;">BME. Esmail Almahdi</h3>
+                <p style="color: var(--text-light); font-size: 14px; margin: 0;">Chief Executive Officer</p>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 50px;">Our Commitment</h3>
+        <p>Under the leadership of our CEO, Right Tec is committed to:</p>
+        <ul>
+            <li>Delivering innovative medical solutions that improve patient outcomes</li>
+            <li>Maintaining the highest standards of quality and safety</li>
+            <li>Building strong partnerships with global leaders in healthcare</li>
+            <li>Investing in our team and fostering a culture of excellence</li>
+            <li>Continuously adapting to market changes and technological advancements</li>
+        </ul>
+    </div>
+</div>
+
+<style>
+    @media (max-width: 768px) {
+        div[style*="grid-template-columns: 1fr 1fr"] {
+            grid-template-columns: 1fr !important;
+        }
+    }
+</style>
+{% endblock %}

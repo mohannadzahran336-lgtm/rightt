@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Partnership Benefits - Right Tec{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="page-header">
+    <h1>Partnership Benefits</h1>
+    <p>Why choose Right Tec as your partner</p>
+</div>
+
+<!-- Page Content -->
+<div class="page-content">
+    <div class="content-section">
+        <h2>Your Partnership Rights:</h2>
+        <p>We believe in fair and transparent partnerships built on mutual respect and trust</p>
+
+        <div class="rights-grid" style="margin-top: 35px;">
+            <div class="right-card">
+                <div class="right-image-wrapper">
+                    <img src="{% static 'img/y.png' %}" alt="The Right to a Respectful Relationship" class="right-image">
+                </div>
+                <div class="right-content">
+                    <h3>The Right to a Respectful Relationship</h3>
+                    <p>You run a business targeting a specific clientele. You deserve access to a local representative who understands the local market and cares about the success of your business first and foremost.</p>
+                </div>
+            </div>
+
+            <div class="right-card">
+                <div class="right-image-wrapper">
+                    <img src="{% static 'img/nn.png' %}" alt="The Right to Protect Your Brand" class="right-image">
+                </div>
+                <div class="right-content">
+                    <h3>The Right to Protect Your Brand</h3>
+                    <p>Your business and the integrity of its brand should be protected in any transaction you conduct.</p>
+                </div>
+            </div>
+
+            <div class="right-card">
+                <div class="right-image-wrapper">
+                    <img src="{% static 'img/hh.png' %}" alt="The Right to Clear Terms" class="right-image">
+                </div>
+                <div class="right-content">
+                    <h3>The Right to Clear Terms</h3>
+                    <p>Your contract should be clear and understandable. Material terms and limitations should not be buried where they are hard to find. Stated fees should be inclusive of all incidental costs.</p>
+                </div>
+            </div>
+
+            <div class="right-card">
+                <div class="right-image-wrapper">
+                    <img src="{% static 'img/jj.png' %}" alt="The Right to The Finest Quality Standards" class="right-image">
+                </div>
+                <div class="right-content">
+                    <h3>The Right to The Finest Quality Standards</h3>
+                    <p>Suitable quality is determined by product users, clients or customers. You should be assured a systematic measurement, comparison with specific standards, monitoring of processes and an associated feedback loop that confers error prevention.</p>
+                </div>
+            </div>
+
+            <div class="right-card">
+                <div class="right-image-wrapper">
+                    <img src="{% static 'img/io.png' %}" alt="The Right to Prompt Payment" class="right-image">
+                </div>
+                <div class="right-content">
+                    <h3>The Right to Prompt Payment</h3>
+                    <p>Running a business is challenging enough; you should receive payment well within the agreed period for services/products.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block title %}Our Partners - Right Tec{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="page-header">
+    <h1>Our Partners</h1>
+    <p>Global Leaders in Healthcare Solutions</p>
+</div>
+
+<!-- Page Content -->
+<div class="page-content">
+    <div class="content-section">
+        <h2>Our Global Partners</h2>
+        <p>Right Tec is proud to work with leading companies from around the world to deliver the best medical solutions.</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 25px; margin: 40px 0;">
+            {% for partner in partners %}
+            <div style="background: white; border-radius: 12px; padding: 20px; text-align: center; box-shadow: var(--shadow); transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; min-height: 150px;">
+                {% if partner.logo %}
+                <img src="{{ partner.logo.url }}" alt="{{ partner.name }}" style="max-width: 100%; max-height: 100px; object-fit: contain;">
+                {% else %}
+                <div style="text-align: center; color: var(--text-light);">
+                    <i class="fas fa-building" style="font-size: 40px; margin-bottom: 10px; display: block;"></i>
+                    <p>{{ partner.name }}</p>
+                </div>
+                {% endif %}
+            </div>
+            {% empty %}
+            <div style="grid-column: 1 / -1; text-align: center; padding: 40px;">
+                <p style="color: var(--text-light); font-size: 16px;">No partners available yet.</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<style>
+    div[style*="min-height: 150px"]:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+</style>
+{% endblock %}

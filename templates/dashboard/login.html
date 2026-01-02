@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block title %}Admin Login - Right Tec{% endblock %}
+
+{% block content %}
+<div style="min-height: 80vh; display: flex; align-items: center; justify-content: center; background: var(--bg-light);">
+    <div style="background: white; padding: 40px; border-radius: 12px; box-shadow: var(--shadow-lg); width: 100%; max-width: 400px;">
+        <h2 style="text-align: center; color: var(--primary-color); margin-bottom: 30px;">Admin Login</h2>
+        
+        <form method="post">
+            {% csrf_token %}
+            
+            <div style="margin-bottom: 20px;">
+                <label for="username" style="display: block; margin-bottom: 8px; color: var(--text-dark); font-weight: 600;">Username</label>
+                <input type="text" id="username" name="username" class="form-control" required style="border: 1px solid var(--border-color); border-radius: 8px; padding: 10px;">
+            </div>
+            
+            <div style="margin-bottom: 30px;">
+                <label for="password" style="display: block; margin-bottom: 8px; color: var(--text-dark); font-weight: 600;">Password</label>
+                <input type="password" id="password" name="password" class="form-control" required style="border: 1px solid var(--border-color); border-radius: 8px; padding: 10px;">
+            </div>
+            
+            <button type="submit" class="btn" style="width: 100%; background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: white; padding: 12px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                Login
+            </button>
+        </form>
+        
+        <p style="text-align: center; margin-top: 20px; color: var(--text-light);">
+            <a href="{% url 'core:home' %}" style="color: var(--primary-color); text-decoration: none;">Back to Home</a>
+        </p>
+    </div>
+</div>
+{% endblock %}

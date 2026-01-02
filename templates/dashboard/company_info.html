@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}Company Information - Dashboard{% endblock %}
+
+{% block content %}
+<div style="min-height: 80vh; background: var(--bg-light); padding: 40px 20px;">
+    <div class="container" style="max-width: 700px;">
+        <h1 style="color: var(--primary-color); margin-bottom: 30px;">Company Information</h1>
+        
+        <div style="background: white; padding: 30px; border-radius: 12px; box-shadow: var(--shadow);">
+            <form method="post" enctype="multipart/form-data">
+                {% csrf_token %}
+                
+                {% for field in form %}
+                    <div style="margin-bottom: 20px;">
+                        <label for="{{ field.id_for_label }}" style="display: block; margin-bottom: 8px; color: var(--text-dark); font-weight: 600;">
+                            {{ field.label }}
+                        </label>
+                        {{ field }}
+                        {% if field.errors %}
+                        <div style="color: #ff6b6b; font-size: 12px; margin-top: 5px;">
+                            {{ field.errors }}
+                        </div>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+                
+                <div style="display: flex; gap: 10px; margin-top: 30px;">
+                    <button type="submit" class="btn" style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: white; padding: 12px 30px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; flex: 1;">
+                        Save Changes
+                    </button>
+                    <a href="{% url 'dashboard:dashboard' %}" class="btn" style="background: var(--bg-light); color: var(--text-dark); padding: 12px 30px; border-radius: 8px; border: 1px solid var(--border-color); font-weight: 600; text-decoration: none; text-align: center; flex: 1;">
+                        Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Right Tech - Medical Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="img/logo.png" alt="Right Tec Logo" class="logo-img">
+                <span class="company-name">Right Tec</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">About Us <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="about-who-we-are.html" class="dropdown-link">Who We Are</a>
+                        <a href="about-ceo-message.html" class="dropdown-link">CEO's Message</a>
+                        <a href="about-business-methodology.html" class="dropdown-link">Business Methodology</a>
+                    </div>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Products</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Our Services <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#services" class="dropdown-link">Some of our projects</a>
+                    </div>
+                </li>
+                
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Partners <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="partners-our-partners.html" class="dropdown-link">Our Partners</a>
+                        <a href="partners-benefits.html" class="dropdown-link">Partnership Benefits</a>
+                    </div>
+                </li>
+                
+                <li class="nav-item">
+                    <button id="lang-toggle" class="nav-link lang-btn">
+                        <i class="fas fa-globe"></i> العربية
+                    </button>
+                </li>
+            </ul>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="welcome">Welcome to Right Tec</h1>
+            <p class="hero-subtitle" data-i18n="leading-medical">Leading Medical Solutions Provider</p>
+            <p class="hero-description" data-i18n="delivering-excellence">Delivering excellence in healthcare products and services</p>
+            <a href="products.html" class="cta-button" data-i18n="explore-products">Explore Our Products</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title" data-i18n="why-choose">Why Choose Right Tec?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Quality Assured</h3>
+                    <p>International standards and rigorous quality control</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Partners</h3>
+                    <p>Cooperation with leading companies worldwide</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Efficient logistics and timely delivery</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Expert Support</h3>
+                    <p>Professional team ready to assist you</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section class="quick-links">
+        <div class="container">
+            <h2 class="section-title" data-i18n="quick-nav">Quick Navigation</h2>
+            <div class="links-grid">
+                <a href="about-who-we-are.html" class="quick-link-card">
+                    <i class="fas fa-building"></i>
+                    <h3>About Us</h3>
+                </a>
+                <a href="products.html" class="quick-link-card">
+                    <i class="fas fa-box"></i>
+                    <h3>Products</h3>
+                </a>
+                <a href="partners-our-partners.html" class="quick-link-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Partners</h3>
+                </a>
+                <a href="about-business-methodology.html" class="quick-link-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Business</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title" data-i18n="some-projects">Some of our projects</h2>
+            
+            <div class="projects-showcase">
+                <!-- YEMEN Project -->
+                <a href="projects-yemen.html" class="project-card">
+                    <div class="project-image-wrapper">
+                        <img src="img/YEMEN.png" alt="YEMEN 1" class="project-image">
+                    </div>
+                    <div class="project-info">
+                        <h3>YEMEN 1</h3>
+                    </div>
+                </a>
+
+                <!-- SOMALILAND Project -->
+                <a href="projects-somaliland.html" class="project-card">
+                    <div class="project-image-wrapper">
+                        <img src="img/soma.png" alt="SOMALILAND 2" class="project-image">
+                    </div>
+                    <div class="project-info">
+                        <h3>SOMALILAND 2</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Right Tec Company</h4>
+                    <p>SANA'A .mdiriat althawra. sharie alqiada</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about-who-we-are.html">Who We Are</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="partners-our-partners.html">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><strong>BME. Esmail Almahdi</strong></p>
+                    <p>Mobile: 00967 770 770 470</p>
+                    <p><i class="fas fa-whatsapp"></i> WhatsApp: 00967 775 012 345</p>
+                    <p>Email: info@right-tec-medical.com</p>
+                    <p>Email: eng.almahdi@gmail.com</p>
+                    <p>Website: www.right-tec-medical.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Right Tec Company. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

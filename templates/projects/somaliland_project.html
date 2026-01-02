@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}Somaliland - Right Tec{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="page-header">
+    <h1>SOMALILAND</h1>
+    <p>Our Services & Projects</p>
+</div>
+
+<!-- Page Content -->
+<div class="page-content">
+    <div class="content-section">
+        <div class="services-country">
+            <div class="country-header">
+                <img src="{% static 'img/soma.png' %}" alt="SOMALILAND" class="country-flag">
+                <h2 class="country-title">SOMALILAND</h2>
+            </div>
+
+            <div class="services-list">
+                <div class="service-item">
+                    <img src="{% static 'img/harg.jpg' %}" alt="International Hospital in Hargeisa" class="service-item-image">
+                    <div class="service-content">
+                        <h3 class="service-title">We own Heart center at international hospital in Hargeisa</h3>
+                    </div>
+                    <div class="service-number"><span>01</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

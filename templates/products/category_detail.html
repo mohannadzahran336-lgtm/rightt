@@ -1,0 +1,85 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ category.name }} - Right Tec{% endblock %}
+
+{% block content %}
+<!-- Page Header -->
+<div class="page-header">
+    <h1>{{ category.name }}</h1>
+    <p>{{ category.description|truncatewords:20 }}</p>
+</div>
+
+<!-- Page Content -->
+<div class="page-content">
+    <div class="content-section">
+        {% if category.slug == 'medical-supplies' %}
+        <h2 style="margin-top: 10px; color: var(--primary-color); font-size: 32px; font-weight: 700;">Heart Supplies Department</h2>
+        <p style="color: var(--text-light); line-height: 1.9; max-width: 980px; margin-top: 12px;">
+            Our heart supplies department offers high-quality products known internationally for their durability and safety for all healthcare providers and patients, ensuring we cover most of the hospital's medical supply needs. All our products and solutions are sourced from global suppliers and implemented by professional representatives who fully understand our added value of always being on time, getting the job done, and ensuring our supplies are available whenever needed
+        </p>
+        <h2 style="margin-top: 45px;">Our Products</h2>
+
+        {% elif category.slug == 'dental-solutions' %}
+        <h2 style="margin-top: 10px; color: var(--primary-color); font-size: 32px; font-weight: 700;">Dental Solutions Division</h2>
+        <p style="color: var(--text-light); line-height: 1.9; max-width: 980px; margin-top: 12px;">
+            Our dental division offers superior solutions and technology backed by excellent customer service. All our dental products and solutions are provided by world-class suppliers and implemented by professionally trained representatives and technicians.
+        </p>
+        <h2 style="margin-top: 45px;">Our Products</h2>
+
+        {% elif category.slug == 'ivd-solutions' %}
+        <h2 style="margin-top: 10px; color: var(--primary-color); font-size: 32px; font-weight: 700;">IVD Solutions Division</h2>
+        <p style="color: var(--text-light); line-height: 1.9; max-width: 980px; margin-top: 12px;">
+            Our IVD Solutions division offers a wide range of services, from basic diagnostic testing to comprehensive and highly advanced laboratory technology. Our complete solutions lay in a wide range of categories that allow practitioners to facilitate their patients' treatment requirements and recovery with utmost ease and confidence.
+        </p>
+        <h2 style="margin-top: 45px;">Our Products</h2>
+
+        {% elif category.slug == 'medical-equipment' %}
+        <h2 style="margin-top: 10px; color: var(--primary-color); font-size: 32px; font-weight: 700;">Medical Equipment Division</h2>
+        <p style="color: var(--text-light); line-height: 1.9; max-width: 980px; margin-top: 12px;">
+            Our medical division enables healthcare providers to deliver safety, treatment, and care to their patients, so that they can return to their everyday lives with comfort and ease. Our subdivisions are distinguished by innovative solutions operated by highly qualified engineers, unique customization abilities, turnkey technological products, and exceptional after-sales service.
+        </p>
+        <h2 style="margin-top: 45px;">Our Products</h2>
+
+        {% else %}
+        <h2>{{ category.name }} Products</h2>
+        {% endif %}
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 30px; margin: 40px 0;">
+            {% for product in products %}
+            <a href="https://wa.me/967775012345" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit; display: block;">
+                <div class="category-product-card" style="background: white; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: all 0.3s ease; cursor: pointer;">
+                    <div style="width: 100%; height: 200px; overflow: hidden; background: var(--bg-light);">
+                        {% if product.image %}
+                        <img class="category-product-image" src="{{ product.image.url }}" alt="{{ product.name }}" style="width: 100%; height: 100%; object-fit: cover;">
+                        {% else %}
+                        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: white;">
+                            <i class="fas fa-image" style="font-size: 40px;"></i>
+                        </div>
+                        {% endif %}
+                    </div>
+                    <div class="category-product-cta" aria-hidden="true">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </div>
+                    <div style="padding: 20px;">
+                        <h4 style="font-size: 18px; color: var(--primary-color); margin-bottom: 10px; font-weight: 600;">{{ product.name }}</h4>
+                        <p style="color: var(--text-light); font-size: 14px;">{{ product.description|truncatewords:20 }}</p>
+                    </div>
+                </div>
+            </a>
+            {% empty %}
+            <div style="grid-column: 1 / -1; text-align: center; padding: 40px;">
+                <p style="color: var(--text-light); font-size: 16px;">No products available in this category yet.</p>
+            </div>
+            {% endfor %}
+        </div>
+
+        {% if category.description %}
+        <div style="margin-top: 60px; padding: 40px; background: var(--bg-light); border-radius: 12px;">
+            <h3>About {{ category.name }}</h3>
+            <p>{{ category.description }}</p>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
